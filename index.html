@@ -91,28 +91,28 @@ body{background-image:none}
 @keyframes drift1{0%{transform:translate(-10%,6%) scale(1) rotate(0)}50%{transform:translate(14%,-10%) scale(1.25) rotate(14deg)}100%{transform:translate(-4%,12%) scale(1.08) rotate(-10deg)}}
 @keyframes drift2{0%{transform:translate(12%,-8%) scale(1.15) rotate(0)}50%{transform:translate(-14%,10%) scale(.92) rotate(-16deg)}100%{transform:translate(6%,14%) scale(1.18) rotate(10deg)}}
 @media(prefers-reduced-motion:reduce){.fx::before{animation-duration:30s}.fx::after{animation-duration:38s}}
-.fx>*{position:absolute;display:block;will-change:transform;opacity:.55;mix-blend-mode:screen}
-.sw1{left:62%;top:12%;width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,var(--c1),var(--c2));filter:blur(2px);box-shadow:0 0 26px 6px color-mix(in srgb,var(--c2) 55%,transparent);animation:swimA 14s ease-in-out infinite alternate}
-.sw2{left:8%;top:62%;width:26px;height:26px;border-radius:50%;background:var(--c3);filter:blur(1px);box-shadow:0 0 20px 5px color-mix(in srgb,var(--c3) 60%,transparent);animation:swimB 11s ease-in-out infinite alternate}
-.sw3{left:22%;top:16%;width:72px;height:72px;border-radius:50%;border:4px solid var(--c4);filter:blur(1.5px);box-shadow:0 0 24px 2px color-mix(in srgb,var(--c4) 55%,transparent);animation:swimC 16s ease-in-out infinite alternate}
-.sw4{left:76%;top:58%;width:48px;height:48px;border-radius:10px;background:linear-gradient(135deg,var(--c4),var(--playhead));filter:blur(3px);box-shadow:0 0 28px 4px color-mix(in srgb,var(--playhead) 45%,transparent);animation:swimB 13s ease-in-out infinite alternate-reverse}
-.sw5,.sw12{filter:blur(2px) drop-shadow(0 0 10px var(--playhead))}
+.fx>*{position:absolute;display:block;will-change:transform;opacity:.55;}
+.sw1{left:62%;top:12%;width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,var(--c1),var(--c2));box-shadow:0 0 26px 6px color-mix(in srgb,var(--c2) 55%,transparent);animation:swimA 14s ease-in-out infinite alternate}
+.sw2{left:8%;top:62%;width:26px;height:26px;border-radius:50%;background:var(--c3);box-shadow:0 0 20px 5px color-mix(in srgb,var(--c3) 60%,transparent);animation:swimB 11s ease-in-out infinite alternate}
+.sw3{left:22%;top:16%;width:72px;height:72px;border-radius:50%;border:4px solid var(--c4);box-shadow:0 0 24px 2px color-mix(in srgb,var(--c4) 55%,transparent);animation:swimC 16s ease-in-out infinite alternate}
+.sw4{left:76%;top:58%;width:48px;height:48px;border-radius:10px;background:linear-gradient(135deg,var(--c4),var(--playhead));box-shadow:0 0 28px 4px color-mix(in srgb,var(--playhead) 45%,transparent);animation:swimB 13s ease-in-out infinite alternate-reverse}
+.sw5,.sw12{}
 .sw5{left:44%;top:72%;width:56px;height:56px;animation:swimA 15s ease-in-out infinite alternate-reverse}
 .sw12{left:85%;top:82%;width:30px;height:30px;animation:swimB 14s ease-in-out infinite alternate-reverse}
 .sw5 i,.sw12 i{display:block;width:100%;height:100%;clip-path:polygon(50% 0,100% 100%,0 100%)}
 .sw5 i{background:var(--playhead)}
 .sw12 i{background:var(--c4)}
-.sw6{left:30%;top:36%;width:160px;height:160px;border-radius:50%;background:var(--c2);filter:blur(40px);opacity:.35;animation:swimC 22s ease-in-out infinite alternate-reverse}
+.sw6{left:30%;top:36%;width:160px;height:160px;border-radius:50%;background:var(--c2);opacity:.35;animation:swimC 22s ease-in-out infinite alternate-reverse}
 .sw7{left:90%;top:20%;width:22px;height:22px;border-radius:6px;background:var(--c3);box-shadow:0 0 18px 4px color-mix(in srgb,var(--c3) 60%,transparent);animation:swimC 10s ease-in-out infinite alternate}
-.sw8{left:3%;top:32%;width:96px;height:28px;border-radius:99px;background:linear-gradient(90deg,var(--c1),var(--c3));filter:blur(5px);animation:swimA 17s ease-in-out infinite alternate}
-.sw9{left:33%;top:48%;width:18px;height:18px;border-radius:50%;background:var(--playhead);filter:blur(1px);box-shadow:0 0 16px 4px color-mix(in srgb,var(--playhead) 55%,transparent);animation:swimB 9s ease-in-out infinite alternate}
-.sw10{left:55%;top:38%;width:40px;height:40px;border-radius:50%;border:3px solid var(--c1);filter:blur(1px);box-shadow:0 0 18px 2px color-mix(in srgb,var(--c1) 55%,transparent);animation:swimC 12s ease-in-out infinite alternate}
-.sw11{left:15%;top:85%;width:34px;height:34px;border-radius:8px;background:var(--c2);filter:blur(2px);box-shadow:0 0 22px 4px color-mix(in srgb,var(--c2) 55%,transparent);animation:swimA 12s ease-in-out infinite alternate}
+.sw8{left:3%;top:32%;width:96px;height:28px;border-radius:99px;background:linear-gradient(90deg,var(--c1),var(--c3));animation:swimA 17s ease-in-out infinite alternate}
+.sw9{left:33%;top:48%;width:18px;height:18px;border-radius:50%;background:var(--playhead);box-shadow:0 0 16px 4px color-mix(in srgb,var(--playhead) 55%,transparent);animation:swimB 9s ease-in-out infinite alternate}
+.sw10{left:55%;top:38%;width:40px;height:40px;border-radius:50%;border:3px solid var(--c1);box-shadow:0 0 18px 2px color-mix(in srgb,var(--c1) 55%,transparent);animation:swimC 12s ease-in-out infinite alternate}
+.sw11{left:15%;top:85%;width:34px;height:34px;border-radius:8px;background:var(--c2);box-shadow:0 0 22px 4px color-mix(in srgb,var(--c2) 55%,transparent);animation:swimA 12s ease-in-out infinite alternate}
 @keyframes swimA{0%{transform:translate(0,0) rotate(0)}33%{transform:translate(-18vw,14vh) rotate(90deg)}66%{transform:translate(10vw,26vh) rotate(200deg)}100%{transform:translate(24vw,-10vh) rotate(320deg)}}
 @keyframes swimB{0%{transform:translate(0,0) scale(1)}33%{transform:translate(16vw,-16vh) scale(1.35)}66%{transform:translate(-12vw,-26vh) scale(.8)}100%{transform:translate(-22vw,8vh) scale(1.1)}}
 @keyframes swimC{0%{transform:translate(0,0) rotate(0) scale(1)}33%{transform:translate(14vw,20vh) rotate(-80deg) scale(1.2)}66%{transform:translate(-16vw,28vh) rotate(-160deg) scale(.85)}100%{transform:translate(-24vw,-8vh) rotate(-260deg) scale(1)}}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .fx>*{mix-blend-mode:screen}}
-:root[data-theme="dark"] .fx>*{mix-blend-mode:screen}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .fx>*{}}
+:root[data-theme="dark"] .fx>*{}
 @media(prefers-reduced-motion:reduce){.fx>*{animation:none!important}html{scroll-behavior:auto}}
 
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:40px;border-top:1px solid var(--line)}
@@ -159,7 +159,7 @@ body{background-image:none}
 .svc p{color:var(--muted);margin-top:10px}
 @media(max-width:800px){.svc{grid-template-columns:1fr}.svc div,.svc div+div{padding:24px 0;border-left:0;border-bottom:1px solid var(--line)}}
 
-.contact{background:linear-gradient(145deg,rgba(255,255,255,.16),rgba(255,255,255,.05));-webkit-backdrop-filter:blur(28px) saturate(180%);backdrop-filter:blur(28px) saturate(180%);color:#fff;border:1px solid rgba(255,255,255,.22);border-radius:32px;padding:60px 36px;text-align:center;box-shadow:inset 0 1px 0 rgba(255,255,255,.4),inset 0 -1px 0 rgba(255,255,255,.06),0 24px 60px -20px rgba(0,0,0,.6)}
+.contact{background:linear-gradient(145deg,rgba(255,255,255,.16),rgba(255,255,255,.05));-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:#fff;border:1px solid rgba(255,255,255,.22);border-radius:32px;padding:60px 36px;text-align:center;box-shadow:inset 0 1px 0 rgba(255,255,255,.4),inset 0 -1px 0 rgba(255,255,255,.06),0 24px 60px -20px rgba(0,0,0,.6)}
 .contact h2{max-width:20ch;margin:0 auto}
 .contact p{margin:16px auto 28px;max-width:46ch;opacity:.75}
 .mail{display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap;margin-top:22px}
@@ -187,8 +187,8 @@ footer{padding:32px 0 48px;color:var(--muted);font-size:.9rem;text-align:center}
 .lang button b{font-weight:700;font-size:.7rem;opacity:.75}
 body{font-family:var(--script-font,"Instrument Sans"),system-ui,sans-serif;transition:opacity .15s ease}
 h1,h2,h3{font-family:var(--script-font,"Instrument Sans"),system-ui,sans-serif}
-[dir=rtl] h1,[dir=rtl] h2,[dir=rtl] h3,[dir=rtl] .brand{letter-spacing:0}
-[dir=rtl] .fancy{font-style:normal;font-family:var(--script-font,"Instrument Sans"),system-ui,sans-serif;font-weight:700}
+ h1, h2, h3, .brand{letter-spacing:0}
+ .fancy{font-style:normal;font-family:var(--script-font,"Instrument Sans"),system-ui,sans-serif;font-weight:700}
 
 .brandwrap{position:relative;display:flex;align-items:center;gap:10px;justify-self:start}
 .langbtn{width:36px;height:36px;border-radius:50%;border:1px solid rgba(200,245,106,.6);background:rgba(0,0,0,.35);color:var(--accent);display:grid;place-items:center;cursor:pointer;padding:0;animation:ringpulse 2.6s ease-out infinite;transition:background .25s,color .25s,transform .25s}
@@ -197,14 +197,14 @@ h1,h2,h3{font-family:var(--script-font,"Instrument Sans"),system-ui,sans-serif}
 @keyframes ringpulse{0%{box-shadow:0 0 0 0 rgba(200,245,106,.55)}70%{box-shadow:0 0 0 10px rgba(200,245,106,0)}100%{box-shadow:0 0 0 0 rgba(200,245,106,0)}}
 @media(prefers-reduced-motion:reduce){.langbtn{animation:none}}
 .lang{position:absolute;top:calc(100% + 10px);inset-inline-start:0;display:flex;flex-direction:column;gap:2px;padding:5px;min-width:160px;background:rgba(3,16,11,.94);border:1px solid rgba(200,245,106,.25);border-radius:14px;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:0 14px 34px -12px rgba(0,0,0,.8),0 0 26px -6px rgba(200,245,106,.35);z-index:40;opacity:0;visibility:hidden;transform:translateY(-8px) scale(.94);transform-origin:top left;transition:opacity .22s ease,transform .32s cubic-bezier(.2,.9,.3,1.2),visibility 0s .32s}
-[dir=rtl] .lang{transform-origin:top right}
+ .lang{transform-origin:top right}
 .lang.open{opacity:1;visibility:visible;transform:none;transition:opacity .22s ease,transform .32s cubic-bezier(.2,.9,.3,1.2),visibility 0s}
 .lang.open button{animation:popin .35s cubic-bezier(.2,.9,.3,1.2) both}
 .lang.open button:nth-child(2){animation-delay:.04s}
 .lang.open button:nth-child(3){animation-delay:.08s}
 .lang.open button:nth-child(4){animation-delay:.12s}
 @keyframes popin{from{opacity:0;transform:translateX(-8px)}to{opacity:1;transform:none}}
-[dir=rtl] .lang.open button{animation-name:popinrtl}
+ .lang.open button{animation-name:popinrtl}
 @keyframes popinrtl{from{opacity:0;transform:translateX(8px)}to{opacity:1;transform:none}}
 .lang button{display:flex;justify-content:space-between;align-items:center;gap:12px;border:0;background:transparent;color:var(--ink);font:500 .85rem "Instrument Sans",sans-serif;padding:7px 11px;border-radius:9px;cursor:pointer;text-align:start;transition:background .2s,color .2s}
 .lang button:hover{background:rgba(255,255,255,.07)}
@@ -229,8 +229,28 @@ h1,h2,h3{font-family:var(--script-font,"Instrument Sans"),system-ui,sans-serif}
 .flag:nth-child(4){animation-delay:1.2s}
 .flag svg{width:100%;height:100%;display:block}
 @keyframes flagfloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
-@media(prefers-reduced-motion:reduce){.flag{animation:none}}
 @media(max-width:600px){.flag{width:32px;height:32px}}
+
+.rv-t{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform 1s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.rv-t.in{opacity:1;transform:none}
+.rv{transition:opacity .9s ease,transform 1.1s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+
+@media(max-width:600px){
+  .wrap{padding:0 16px}
+  .nav{height:64px;gap:8px}
+  .brandwrap{gap:6px}
+  .brand{font-size:.92rem;gap:6px;white-space:nowrap}
+  .brand svg{width:22px;height:22px}
+  .langbtn{width:32px;height:32px}
+  .langbtn svg{width:17px;height:17px}
+  .navr .btn{min-width:0;padding:9px 13px;font-size:.84rem}
+  .lang{min-width:150px}
+}
+@media(max-width:370px){
+  .brand{font-size:.84rem}
+  .navr .btn{padding:8px 10px;font-size:.8rem}
+  .wrap{padding:0 12px}
+}
 </style>
 </head>
 <body>
@@ -273,7 +293,7 @@ h1,h2,h3{font-family:var(--script-font,"Instrument Sans"),system-ui,sans-serif}
       <div class="stat"><b data-i18n="s1v">5 yrs</b><span data-i18n="s1l">Editing experience</span></div>
       <div class="stat"><b data-i18n="s2v">120+</b><span data-i18n="s2l">Projects delivered</span></div>
       <div class="stat"><b data-i18n="s3v">Pr · AE</b><span data-i18n="s3l">Premiere Pro and After Effects</span></div>
-      <div class="stat"><b data-i18n="s4v">12 h</b><span data-i18n="s4l">Average turnaround</span></div>
+      <div class="stat"><b data-i18n="s4v">48 h</b><span data-i18n="s4l">Average turnaround</span></div>
     </div>
   </div>
 </section>
@@ -365,17 +385,8 @@ h1,h2,h3{font-family:var(--script-font,"Instrument Sans"),system-ui,sans-serif}
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&vm.classList.contains('open'))closeVm()});
 })();
 </script>
-<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
 <script>
 (function(){
-  if(window.Lenis&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
-    var lenis=new Lenis({duration:1.15,easing:function(t){return Math.min(1,1.001-Math.pow(2,-10*t))},smoothWheel:true});
-    (function raf(t){lenis.raf(t);requestAnimationFrame(raf)})(performance.now());
-    document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(e){
-      var id=a.getAttribute('href'),el=id.length>1?document.querySelector(id):null;
-      if(id==='#top'||el){e.preventDefault();lenis.scrollTo(id==='#top'?0:el,{offset:-70})}
-    })});
-  }
   var btns=document.querySelectorAll('.filters button'),cards=document.querySelectorAll('.card');
   btns.forEach(function(b){b.addEventListener('click',function(){
     btns.forEach(function(x){x.setAttribute('aria-pressed',x===b)});
@@ -387,15 +398,24 @@ h1,h2,h3{font-family:var(--script-font,"Instrument Sans"),system-ui,sans-serif}
     var m=document.documentElement.scrollHeight-window.innerHeight;
     var p=m>0?Math.min(1,Math.max(0,window.scrollY/m)):0;
     var o=Math.max(0,1-window.scrollY/300);brand.style.opacity=o.toFixed(3);brand.style.pointerEvents=o<.05?'none':'';
-    fx.style.setProperty('--gx',(100-p*80).toFixed(1)+'%');
-    fx.style.setProperty('--gy',(100-p*85).toFixed(1)+'%');
   }
   window.addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(shade)}},{passive:true});
   window.addEventListener('resize',shade);
   shade();
   if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window){
     var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15,rootMargin:'0px 0px -6% 0px'});
-    document.querySelectorAll('.card,.svc>div').forEach(function(el,i){el.style.setProperty('--d',((i%3)*0.1)+'s');el.classList.add('rv');io.observe(el)});
+    var bigSel='.card,.svc>div';
+    var textSel='.hero .badge,.hero h1,.hero .lead,.hero .langlogos,.hero .cta,.hero .stat,.about .portrait,.about h2,.about p,.about .tags span,.head h2,.head p,.contact h2,.contact p,.contact .btn,.contact .mail,footer .wrap';
+    document.querySelectorAll(bigSel).forEach(function(el){
+      var sib=Array.prototype.indexOf.call(el.parentNode.children, el);
+      el.style.setProperty('--d', ((sib%3)*0.12)+'s');
+      el.classList.add('rv'); io.observe(el);
+    });
+    document.querySelectorAll(textSel).forEach(function(el){
+      var sib=Array.prototype.indexOf.call(el.parentNode.children, el);
+      el.style.setProperty('--d', ((sib%4)*0.09)+'s');
+      el.classList.add('rv-t'); io.observe(el);
+    });
   }
   var links=[].slice.call(document.querySelectorAll('.nav ul a')),secs=links.map(function(a){return document.querySelector(a.getAttribute('href'))});
   function spy(){
@@ -450,7 +470,7 @@ var LANGS = [
    "s2l": "Projects delivered",
    "s3v": "Pr · AE",
    "s3l": "Premiere Pro and After Effects",
-   "s4v": "12 h",
+   "s4v": "48 h",
    "s4l": "Average turnaround",
    "about_h": "Hi, I’m Foji.",
    "about_p1": "I edit short-form and long-form video for creators, brands and agencies. Most of my work is Reels, TikToks, commercial ads and sales videos, where every second has to earn its place.",
@@ -525,7 +545,7 @@ var LANGS = [
    "s2l": "projets livrés",
    "s3v": "Pr · AE",
    "s3l": "Premiere Pro et After Effects",
-   "s4v": "12 h",
+   "s4v": "48 h",
    "s4l": "délai moyen",
    "about_h": "Bonjour, je suis Foji.",
    "about_p1": "Je monte des vidéos courtes et longues pour créateurs, marques et agences. La plupart de mon travail : Reels, TikToks, publicités commerciales et vidéos de vente, où chaque seconde doit mériter sa place.",
@@ -600,7 +620,7 @@ var LANGS = [
    "s2l": "مشروعًا منجزًا",
    "s3v": "Pr · AE",
    "s3l": "Premiere Pro و After Effects",
-   "s4v": "12 ساعة",
+   "s4v": "48 ساعة",
    "s4l": "متوسط وقت التسليم",
    "about_h": "مرحبًا، أنا فوجي.",
    "about_p1": "أقوم بمونتاج الفيديو القصير والطويل للمبدعين والعلامات التجارية والوكالات. معظم عملي ريلز وتيك توك وإعلانات تجارية وفيديوهات بيعية، حيث يجب أن تستحق كل ثانية مكانها.",
@@ -675,7 +695,7 @@ var LANGS = [
    "s2l": "abgeschlossene Projekte",
    "s3v": "Pr · AE",
    "s3l": "Premiere Pro und After Effects",
-   "s4v": "12 Std.",
+   "s4v": "48 Std.",
    "s4l": "durchschnittliche Bearbeitungszeit",
    "about_h": "Hi, ich bin Foji.",
    "about_p1": "Ich schneide Kurz- und Langformvideos für Creator, Marken und Agenturen. Der Großteil meiner Arbeit sind Reels, TikToks, Werbespots und Verkaufsvideos, bei denen jede Sekunde ihren Platz verdienen muss.",
