@@ -251,6 +251,14 @@ h1,h2,h3{font-family:var(--script-font,"Instrument Sans"),system-ui,sans-serif}
   .navr .btn{padding:8px 10px;font-size:.8rem}
   .wrap{padding:0 12px}
 }
+
+.brand svg,.langbtn{flex:none}
+.langbtn{position:relative;aspect-ratio:1/1;animation:none;box-shadow:0 0 14px rgba(200,245,106,.25);will-change:transform}
+.langbtn::after{content:"";position:absolute;inset:-1px;border-radius:50%;border:2px solid rgba(200,245,106,.75);pointer-events:none;animation:ringscale 2.6s cubic-bezier(.2,.6,.3,1) infinite;will-change:transform,opacity}
+@keyframes ringscale{0%{transform:scale(1);opacity:.75}100%{transform:scale(1.75);opacity:0}}
+.rv-t.in,.rv.in{transition:opacity .9s ease var(--d,0s),transform 1s cubic-bezier(.2,.7,.2,1) var(--d,0s),filter .3s ease,box-shadow .3s ease}
+.btn{transition:filter .3s ease,transform .3s ease,box-shadow .3s ease}
+.btn:hover{filter:brightness(1.1)}
 </style>
 </head>
 <body>
