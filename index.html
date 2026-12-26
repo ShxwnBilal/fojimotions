@@ -269,6 +269,12 @@ h1,h2,h3{font-family:var(--script-font,"Instrument Sans"),system-ui,sans-serif}
 @media(prefers-reduced-motion:no-preference){.navr .btn{transition:transform .3s ease,filter .3s ease}}
 @media(max-width:600px){.navr .btn{line-height:1.1}}
 .cta{justify-content:center}
+
+.navr{display:flex;align-items:center;justify-content:center;justify-self:end;height:100%}
+.navr .btn{opacity:0;transform:translateY(-10px) scale(.92);pointer-events:none;transition:opacity .45s ease,transform .6s cubic-bezier(.2,.9,.3,1.15),filter .3s ease;align-self:center}
+.navr.show .btn{opacity:1;transform:none;pointer-events:auto}
+.navr.show .btn:hover{transform:translateY(-2px)}
+@media(max-width:600px){.navr .btn{min-width:0;margin:0}}
 </style>
 </head>
 <body>
@@ -847,6 +853,14 @@ var LANGS = [
     else if (byCode(browser)) start = browser;
   } catch(e) {}
   apply(byCode(start));
+})();
+</script>
+<script>
+(function(){
+  var nav=document.querySelector('.navr');
+  function upd(){ nav.classList.toggle('show', window.scrollY > 420); }
+  window.addEventListener('scroll', upd, {passive:true});
+  upd();
 })();
 </script>
 </body>
